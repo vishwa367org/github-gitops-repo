@@ -1,0 +1,12 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: demo-app
+
+resources:
+  - deployment.yaml
+  - service.yaml
+
+images:
+  - name: acrgithubaksdemo007.azurecr.io/nodejs-app
+    newTag: "654bc1be89fdcc908d2f78e8b4960b3cd493dd99"
